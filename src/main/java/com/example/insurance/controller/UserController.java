@@ -24,7 +24,6 @@ public class UserController {
         userRepository.save(user);
         return "User registered successfully!";
     }
-
     // Login
     @PostMapping("/login")
     public String login(@RequestBody User user) {
